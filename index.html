@@ -686,7 +686,7 @@
   /* ===== PORTFOLIO ACCORDION ===== */
   .acc-gallery{display:flex;flex-direction:column;gap:var(--gap);}
   .acc-gallery.is-collapsed{max-height:calc(var(--row) * 2 + var(--gap) + 95px);overflow:hidden;}
-  .acc-row{display:flex;gap:var(--gap);height:var(--row);transition:height .6s cubic-bezier(.22,.61,.36,1);}
+  .acc-row{display:flex;flex-shrink:0;gap:var(--gap);height:var(--row);transition:height .6s cubic-bezier(.22,.61,.36,1);}
   .acc-row.is-tall{height:calc(var(--row) * 1.65);}
   .acc-item{position:relative;flex:1 1 0%;min-width:0;overflow:hidden;border-radius:4px;border:1px solid var(--line);background:linear-gradient(150deg,#1c130a,#0b0805);padding:0;margin:0;cursor:pointer;text-align:left;font:inherit;color:inherit;transition:flex-grow .6s cubic-bezier(.22,.61,.36,1);}
   .acc-item.is-open{flex-grow:2.4;}
@@ -909,6 +909,7 @@
     <div class="tabs" role="tablist" aria-label="Filter portfolio">
       <button class="tab is-active" data-cat="all">All</button>
       <button class="tab" data-cat="weddings">Weddings</button>
+      <button class="tab" data-cat="celebrations">Celebrations</button>
       <button class="tab" data-cat="corporate">Corporate</button>
       <button class="tab" data-cat="charity">Charity</button>
       <button class="tab" data-cat="stage">Stage &amp; Festival</button>
@@ -922,60 +923,102 @@
           <span class="acc-play" aria-hidden="true"><span class="acc-play-circle"><svg viewBox="0 0 24 24" fill="#f5ecda"><path d="M5 3l16 9-16 9z"/></svg></span></span>
           <span class="acc-cap"><span class="acc-cat">Stage &amp; Festival</span><span class="acc-title">Live performance</span></span>
         </button>
-        <button type="button" class="acc-item" data-cat="corporate" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/harrods-memo-paris-london.webp" alt="Sand art brand performance for Memo Paris at Harrods" loading="lazy"></span>
+        <button type="button" class="acc-item" data-cat="celebrations" aria-expanded="false">
+          <span class="acc-media"><img width="739" height="630" src="/assets/portfolio/alisha-40th-birthday-sand-calligraphy.webp" alt="Sand calligraphy written on a light table at a 40th birthday party" loading="lazy"></span>
           <span class="acc-scrim" aria-hidden="true"></span>
-          
+          <span class="acc-cap"><span class="acc-cat">Celebrations</span><span class="acc-title">Names in sand, 40th birthday</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="weddings" aria-expanded="false">
+          <span class="acc-media"><img width="800" height="800" src="/assets/portfolio/wedding-stage-square.webp" alt="Live sand art performance on stage at a wedding reception" loading="lazy" style="object-position:center 40%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Weddings</span><span class="acc-title">Wedding reception stage</span></span>
+        </button>
+        </div>
+        <div class="acc-row">
+        <button type="button" class="acc-item" data-cat="corporate" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/harrods-memo-paris-london.webp" alt="Sand art brand performance for Memo Paris at Harrods" loading="lazy" style="object-position:center 38%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
           <span class="acc-cap"><span class="acc-cat">Corporate</span><span class="acc-title">Harrods · Memo Paris</span></span>
         </button>
-        <button type="button" class="acc-item" data-cat="weddings" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="1259" src="/assets/portfolio/manchester-hall-performance.webp" alt="Wedding sand art performance at Manchester Hall" loading="lazy"></span>
+        <button type="button" class="acc-item" data-cat="stage" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="733" src="/assets/portfolio/soho-theatre-stage-hall.webp" alt="Sand art performance on stage at Soho Theatre" loading="lazy"></span>
           <span class="acc-scrim" aria-hidden="true"></span>
-          
-          <span class="acc-cap"><span class="acc-cat">Weddings</span><span class="acc-title">Manchester Hall</span></span>
-        </button>
-        </div>
-        <div class="acc-row">
-        <button type="button" class="acc-item" data-cat="corporate" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="1423" src="/assets/portfolio/manchester-hall-mayor.webp" alt="Civic reception sand art with the Mayor at Manchester Hall" loading="lazy"></span>
-          <span class="acc-scrim" aria-hidden="true"></span>
-          
-          <span class="acc-cap"><span class="acc-cat">Corporate</span><span class="acc-title">Civic reception</span></span>
+          <span class="acc-cap"><span class="acc-cat">Stage &amp; Festival</span><span class="acc-title">Soho Theatre</span></span>
         </button>
         <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="825" src="/assets/portfolio/Calligraphy-Oxford-University.webp" alt="Sand calligraphy at the University of Oxford" loading="lazy"></span>
+          <span class="acc-media"><img width="1100" height="825" src="/assets/portfolio/Calligraphy-Oxford-University.webp" alt="Sand calligraphy gifts presented at the University of Oxford" loading="lazy" style="object-position:center 30%"></span>
           <span class="acc-scrim" aria-hidden="true"></span>
-          
           <span class="acc-cap"><span class="acc-cat">Charity</span><span class="acc-title">University of Oxford</span></span>
         </button>
-        <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/Workshop-kids-school.webp" alt="Children creating sand art at a school workshop" loading="lazy"></span>
-          <span class="acc-scrim" aria-hidden="true"></span>
-          
-          <span class="acc-cap"><span class="acc-cat">Charity</span><span class="acc-title">School workshop</span></span>
-        </button>
         </div>
         <div class="acc-row">
         <button type="button" class="acc-item" data-cat="weddings" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/private-event-intimate.webp" alt="Intimate private wedding sand art performance" loading="lazy"></span>
+          <span class="acc-media"><img width="1100" height="1259" src="/assets/portfolio/manchester-hall-performance.webp" alt="Wedding sand art performance at Manchester Hall" loading="lazy" style="object-position:center 45%"></span>
           <span class="acc-scrim" aria-hidden="true"></span>
-          
-          <span class="acc-cap"><span class="acc-cat">Weddings</span><span class="acc-title">Private love story</span></span>
+          <span class="acc-cap"><span class="acc-cat">Weddings</span><span class="acc-title">Manchester Hall</span></span>
         </button>
         <button type="button" class="acc-item" data-cat="corporate" aria-expanded="false">
-          <span class="acc-media"><img width="900" height="1200" src="/assets/portfolio/Birmingham-Council-House.webp" alt="Gala dinner sand art at Birmingham Council House" loading="lazy"></span>
+          <span class="acc-media"><img width="900" height="1200" src="/assets/portfolio/Birmingham-Council-House-1.webp" alt="Sand drawing on a light table at a gala dinner in Birmingham" loading="lazy" style="object-position:center 72%"></span>
           <span class="acc-scrim" aria-hidden="true"></span>
-          
-          <span class="acc-cap"><span class="acc-cat">Corporate</span><span class="acc-title">Birmingham Council House</span></span>
+          <span class="acc-cap"><span class="acc-cat">Corporate</span><span class="acc-title">Gala dinner, Birmingham</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="930" src="/assets/portfolio/bosnia-house-statehood-day-performance.webp" alt="Bilal Köse drawing live sand art at Bosnia House, Birmingham, for Statehood Day" loading="lazy" style="object-position:center 45%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Community</span><span class="acc-title">Bosnia House, Birmingham</span></span>
+        </button>
+        </div>
+        <div class="acc-row">
+        <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/srebrenica-commemoration-council-house-sand-animation.webp" alt="Live sand animation projected on a big screen at Birmingham Council House" loading="lazy" style="object-position:center 55%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Community</span><span class="acc-title">Srebrenica commemoration</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="celebrations" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="940" src="/assets/portfolio/alisha-40th-birthday-live-sand-art.webp" alt="Bilal Köse drawing live sand art at a 40th birthday party" loading="lazy" style="object-position:center 35%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Celebrations</span><span class="acc-title">40th birthday show</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
+          <span class="acc-media"><img width="900" height="1200" src="/assets/portfolio/oxford-academy.webp" alt="The Oxford Academy school performance" loading="lazy" style="object-position:center 75%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Schools</span><span class="acc-title">The Oxford Academy</span></span>
+        </button>
+        </div>
+        <div class="acc-row">
+        <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/Workshop-kids-school.webp" alt="Children creating sand art on light tables" loading="lazy" style="object-position:center 45%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Charity</span><span class="acc-title">School workshop</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="corporate" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="1423" src="/assets/portfolio/manchester-hall-mayor.webp" alt="Sand art at a civic reception with the Mayor of Trafford" loading="lazy" style="object-position:center 60%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Corporate</span><span class="acc-title">Civic reception</span></span>
         </button>
         <button type="button" class="acc-item" data-cat="stage" aria-expanded="false">
-          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/sand-pouring-action.webp" alt="Sand poured by hand over a backlit table" loading="lazy"></span>
+          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/sand-pouring-action.webp" alt="Sand poured by hand over a backlit table" loading="lazy" style="object-position:center 62%"></span>
           <span class="acc-scrim" aria-hidden="true"></span>
-          
           <span class="acc-cap"><span class="acc-cat">Stage &amp; Festival</span><span class="acc-title">Drawn live, by hand</span></span>
         </button>
         </div>
-      </div>
+        <div class="acc-row">
+        <button type="button" class="acc-item" data-cat="weddings" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="1467" src="/assets/portfolio/private-event-intimate.webp" alt="Intimate private wedding sand art performance" loading="lazy" style="object-position:center 40%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Weddings</span><span class="acc-title">Private love story</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="corporate" aria-expanded="false">
+          <span class="acc-media"><img width="900" height="1200" src="/assets/portfolio/Birmingham-Council-House.webp" alt="Gala dinner sand art at Birmingham Council House" loading="lazy" style="object-position:center 60%"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Corporate</span><span class="acc-title">Birmingham Council House</span></span>
+        </button>
+        <button type="button" class="acc-item" data-cat="charity" aria-expanded="false">
+          <span class="acc-media"><img width="1100" height="825" src="/assets/portfolio/northen-cross-calligraphy.webp" alt="Bilal Köse with a sand calligraphy artwork" loading="lazy"></span>
+          <span class="acc-scrim" aria-hidden="true"></span>
+          <span class="acc-cap"><span class="acc-cat">Community</span><span class="acc-title">Northern Cross</span></span>
+        </button>
+        </div>
       <div class="gallery-fade" aria-hidden="true"></div>
     </div>
     <div class="port__more"><button class="more-btn" id="moreBtn"><span class="more-txt">Show more</span><span class="chev" aria-hidden="true">▾</span></button></div>
