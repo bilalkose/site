@@ -43,7 +43,19 @@
   </url>
   <url>
     <loc>https://bilalkose.co.uk/blog/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bilalkose.co.uk/blog/macfest-muslim-arts-awards-sand-art-manchester.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://bilalkose.co.uk/blog/bosnia-statehood-day-sand-art-birmingham.html</loc>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
