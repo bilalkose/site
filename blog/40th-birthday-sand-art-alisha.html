@@ -428,6 +428,8 @@
 .article-figure{margin:32px 0;}
 .article-figure img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);}
 .article-figure figcaption{color:var(--mute);font-size:.85rem;line-height:1.5;margin-top:10px;text-align:center;}
+.article-figure--video{max-width:340px;margin-left:auto;margin-right:auto;}
+.article-figure video{display:block;width:100%;height:auto;border-radius:6px;border:1px solid var(--line);background:#0b0805;}
 .article-related{border-top:1px solid var(--line);padding:48px 0;}
 .article-related .wrap{max-width:720px;}
 .article-related h4{color:var(--mute);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;margin:0 0 20px;text-align:center;}
@@ -497,6 +499,9 @@
 <p>For a milestone birthday, that makes the evening feel like a gift. The guest of honour watches her own story appear in front of everyone she loves. At Alisha's party, the guests spent much of the show guessing what the next picture would be.</p>
 
 <figure class="article-figure"><img src="/assets/portfolio/alisha-40th-birthday-sand-drawing.webp" width="1080" height="590" alt="A sand drawing of Alisha with a London skyline and the words Alisha 40th Birthday written in sand" loading="lazy" decoding="async"><figcaption>One of the pictures from the evening: Alisha, a London skyline and her name in sand.</figcaption></figure>
+
+<figure class="article-figure article-figure--video"><video data-loop autoplay muted loop playsinline preload="metadata" poster="/assets/video/alisha-40th-birthday-poster.webp" width="720" height="1280" aria-label="Alisha and her guests celebrating with the finished sand drawing at her 40th birthday party"><source src="/assets/video/alisha-40th-birthday.mp4" type="video/mp4"></video><figcaption>Alisha and her guests celebrating with the finished drawing.</figcaption></figure>
+<script>if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){document.querySelectorAll("video[data-loop]").forEach(function(v){v.removeAttribute("autoplay");v.pause();v.controls=true;});}</script>
 
 <h2>How a Birthday Story Is Built</h2>
 <p>Every birthday show starts with a conversation, not a template. I ask about the places that matter, the people who matter, and the moments the person is proud of. Alisha's story focused on her highest achievements, and the pictures were chosen to celebrate them.</p>
