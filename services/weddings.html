@@ -510,6 +510,7 @@
 @media(max-width:760px){.svc-gallery{grid-template-columns:repeat(2,1fr);}.svc-cta__inner{padding:30px 22px;}.svc-cards{grid-template-columns:1fr;}.svc-body p{font-size:1.04rem;}}
 @media(prefers-reduced-motion:reduce){.svc-back,.svc-related-grid a{transition:none;}}
 </style>
+<link rel="stylesheet" href="/assets/css/v2.css" />
 </head>
 <body id="home">
 <header class="nav">
@@ -553,7 +554,7 @@
     <div class="wrap">
       <a href="/#events" class="svc-back">← All performances</a>
       <p class="eyebrow">Weddings &amp; love stories</p>
-      <h1>Your love story, drawn live in sand</h1>
+      <h1>Your love story, <em>drawn live in sand</em></h1>
       <p class="svc-lead">Imagine the room going quiet. The lights dim. And then, on a large screen, your story begins to appear, grain by grain, drawn by hand in real time. The place you first met. The city where you fell in love. The proposal. Your names, joined together in flowing sand. This is a wedding sand art performance: the single most personal piece of entertainment you can give your guests.</p>
       <div class="svc-meta"><div><b>From £770</b>Early Booking from £700</div><div><b>UK + worldwide</b>Available everywhere</div><div><b>Bespoke</b>Designed around you</div></div>
     </div>
@@ -646,6 +647,7 @@
     </div>
   </section>
   <div class="svc-cta">
+    <div class="sandline" aria-hidden="true"></div>
     <div class="svc-cta__inner">
       <h3>Tell me about your wedding</h3>
       <p>Share your date, your venue and a little about your story. I will personally reply within 24 hours with availability and a tailored quote.</p>
@@ -988,5 +990,6 @@ function initSand(canvas, opts){
 initSand(document.getElementById('sand'),{densityDiv:480,cap:4800,interactive:true,meteors:true});
 initSand(document.getElementById('bookSand'),{densityDiv:1500,cap:700,interactive:false,meteors:false});
 </script>
+<script src="/assets/js/v2.js" defer></script>
 </body>
 </html>

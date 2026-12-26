@@ -717,6 +717,7 @@
     .acc-item.is-open .acc-title{font-size:1.05rem;}
   }
 </style>
+<link rel="stylesheet" href="/assets/css/v2.css" />
 </head>
 <body id="home">
 
@@ -1045,6 +1046,7 @@
   </section>
 
   <!-- ===== REVIEWS ===== -->
+  <div class="sandline" aria-hidden="true"></div>
   <section class="sec reviews" id="reviews">
     <div class="reviews__glow" aria-hidden="true"></div>
     <div class="reviews__head center">
@@ -1220,10 +1222,11 @@
   </section>
 
   <!-- ===== ABOUT ===== -->
+  <div class="sandline" aria-hidden="true"></div>
   <section class="sec" id="about">
     <div class="wrap about__grid">
       <figure class="about__media" style="margin:0;">
-        <img width="1100" height="825" src="/assets/portfolio/northen-cross-calligraphy.webp" alt="Bilal Köse with a sand calligraphy artwork">
+        <img width="1100" height="1467" src="/assets/portfolio/private-event-intimate.webp" alt="Bilal Köse drawing in sand at his light table" loading="lazy">
       </figure>
       <div class="about__body">
         <p class="eyebrow">The artist</p>
@@ -1314,6 +1317,7 @@
   </section>
 
   <!-- ===== FAQ ===== -->
+  <div class="sandline" aria-hidden="true"></div>
   <section class="sec" id="faq">
     <div class="faq__head center">
       <p class="eyebrow">Good to know</p>
@@ -1704,5 +1708,6 @@ function initSand(canvas, opts){
 initSand(document.getElementById('sand'),{densityDiv:480,cap:4800,interactive:true,meteors:true});
 initSand(document.getElementById('bookSand'),{densityDiv:1500,cap:700,interactive:false,meteors:false});
 </script>
+<script src="/assets/js/v2.js" defer></script>
 </body>
 </html>
